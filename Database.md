@@ -1,0 +1,1 @@
+The database for the EdgeBadge platform relies on the widely used MYSQL database standard. Using Laravel's built-in ORM called [_Eloquent_](http://laravel.com/docs/master/eloquent) this enables quick and easy database querys without the need to get dirty by digging into the database itself. 
