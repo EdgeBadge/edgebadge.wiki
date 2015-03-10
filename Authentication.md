@@ -7,4 +7,10 @@ Mozilla Persona is a decentralized authentication system developed by the Mozill
 In order to verify the user, Persona creates a so called _assertion_ which is basically a cryptographically signed email address. In order to get the plain text data (email address, etc) the website needs to verify the data by sending a POST request to Persona's verification server.
 
 ##Implementation
-todo
+The auth page includes the Persona Javascript library by using a default HTML script tag.
+
+    <script src="https://login.persona.org/include.js"></script>
+
+Using the `navigator.id.watch` function, the browser listens for login or logout events on the page and reacts to them by calling the `onlogin`and `onlogout` callback functions.
+These callbacks start AJAX requests to the backend server for further processing and verification.
+
