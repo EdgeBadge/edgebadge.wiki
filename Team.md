@@ -8,3 +8,4 @@ Diese Aufteilung war gerecht, da jeder ungefähr gleich viel zu Arbeiten hatte u
 
 ## Wie könnte man die Teamarbeit verbessern?
 Besprechen, welcher Mitarbeiter an welchem Teilbereich arbeitet. Generell können mehr teaminterne Meetings die Kommunikation fördern und so den Überblick über das „große Ganze“ ermöglichen.
+Oftmals werden teaminterne Meetings aufgrund der kleinen Teamgröße vernachlässigt. Jedoch hat sich gezeigt, dass gerade solche Meetings maßgeblich zum Projekterfolg beitragen und dem Team die Arbeit erleichtern.
