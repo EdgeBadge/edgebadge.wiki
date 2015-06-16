@@ -1,0 +1,14 @@
+## Arbeitsteilung
+Wie bereits angemerkt gibt es sehr viel Verbesserungspotential bezüglich der Arbeitsteilung. Wir sollten in Zukunft versuchen vom „Pair-Working“ abzuweichen und mehr in das parallele Arbeiten überzugehen. Somit könnte die verfügbare Arbeitszeit pro Person optimal genutzt werden und es kann an mehreren Aufgaben gleichzeitig gearbeitet werden. Somit würden wir viel effizienter arbeiten. Auch hätten wir uns von vornherein mehr Gedanken über die Aufteilung der Arbeitskraft in Frontend und Backend um die gegebenen Ressourcen bestmöglich zu nützen.
+
+## Schulungen
+Die Problematik des fehlenden Wissens kann man sehr gut mit besserem Knowhow-Management lösen. Ein besseres Auseinandersetzen mit den Wissenslücken und eine besser geplante Lernstrategie sollen dazu führen, dass das erlernte Wissen besser hängen bleibt und immer das gerade benötigte Wissen vorhanden ist. Die Programmier-Umgebung und eingesetzte Technologien sollten soweit verstanden und verwendet werden können, dass in der Umsetzung-/Entwicklungsphase so wenig Nachforschung wie möglich betrieben werden muss.  
+
+## Kommunikation innerhalb des Teams
+In Zukunft ist auch eine bessere Kommunikation innerhalb des Teams anzustreben. Es sollten immer alle Mitglieder des Teams über den Arbeitsfortschritt informiert sein, damit sich jeder ein Bild über den momentanen Status bilden zu können und somit jeder über etwaige Verzögerungen Bescheid weiß und auf sie reagieren kann.
+
+## Kommunikation mit dem Auftraggeber
+Nicht nur die Mitarbeiter sollten zu jeder Zeit über den Projekt-Fortschritt informiert werden, sondern in erster Linie auch der Projektauftraggeber. So kann verhindert werden, dass der Auftraggeber von Problemen überrascht wird und in Folge unzufrieden wird, plötzlich um planen muss oder sogar der Zeitrahmen gesprengt wird. Um diesen Informationsaustausch zu gewährleisten müssen erst mal laufend alle Projektdaten gesammelt und ausgewertet werden. So sollte ein Soll-Ist Vergleich erstellt werden, welcher in laufend wiederholenden Meetings oder Gesprächen mit dem Auftraggeber abgeklärt werden müssen um etwaige notwendige Schritte planen und umsetzen zu können. Hierzu wäre es auch hilfreich Technologien wie MS Project zu verwenden, welche es ermöglichen gute Zeit-, Ressourcen- und Fortschrittpläne zu erstellen und viele Informationen bereits ausgewertet bereitstellt.
+
+## Problemlösung
+Im Bereich der Problemlösung gibt es auch noch viel Verbesserungspotential. Es sollte in Folge eines guten Knowhow-Managements möglich sein das alle Projekt-Beteiligten soweit geschult sind um auftretende Probleme durch eigene Initiative und Nachforschungen lösen zu können. Somit bleibt jeder auf seinen Zuständigkeitsbereich konzentriert und es kommt zu keinen Ablenkungen innerhalb des Teams. Natürlich werden aber auch schwerwiegende Probleme auftreten, die gemeinsam gelöst werden müssen. In diesem Fall ist einfach so zeitsparend und effizient wie möglich zu arbeiten.
