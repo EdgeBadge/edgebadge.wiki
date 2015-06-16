@@ -12,3 +12,13 @@ Die Planung wurde nur in Grundzügen eingehalten, da sich im Projektverlauf hera
 
 Als weiteres Manko, stellten sich die relativ grob definierten Arbeitspakete heraus. Trotz einer relativ großen Anzahl an Arbeitspaketen waren diese nicht granular genug um wirklich zu wissen, was bei jedem einzelnem AP zu tun war.
 Natürlich ist es alles andere als einfach, Arbeitspakete zu Projektbeginn bereits akkurat zu definieren. Leider darf man diese Aufgabe aber nicht außer Acht lassen, da schlecht definierte Arbeitspakete schwer umsetzbar und nur mittels Mehraufwand messbar sind.
+
+
+## Wie könnte man die Durchführungsphase effektiver gestalten?
+Jeden Mitarbeiter alleine an eine Aufgabe setzen. Nicht zwei Leute vor einem PC.
+
+## Warum gab es Probleme?
+Hauptproblem war der viel zu komplexe Projektumfang, der anfänglich von allen Projektmitgliedern unterschätzt wurde. Außerdem war die fehlende Erfahrung mit der Programmierung eines umfangreichen Software-Systems ebenfalls ein weiteres Hindernis.
+
+## Wie könnten diese Probleme vermieden werden?
+Durch eine ehrliche und genaue Effort Estimation sowie Machbarkeitsstudie, können solche Probleme vermieden werden. Des weiteren ist anzumerken, dass sich Schulprojekte nur begrenz dazu eignen, noch nie verwendete Technologien zu benützen.
