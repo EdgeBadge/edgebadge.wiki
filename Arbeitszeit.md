@@ -1,8 +1,8 @@
-
+![Arbeitszeitdiagramm](http://i.imgur.com/2OPOJWU.png)
 Aus der Analyse kann man erkennen, dass die Arbeit der Teammitglieder durchaus gleichmäßig verteilt war. Natürlich hat jedes Teammitglied nicht genau gleich viel gearbeitet wie das andere aber jeder hat getan was er konnte um das Projekt erfolgreich zu vollenden allerdings fehlte schlussendlich einfach zu viel Zeit die uns durch diverse Probleme verloren ging. Außerhalb der Schule wurde von uns allen gearbeitet wie man später in der Überstundentabelle darunter erkennen kann. Die Gesamtarbeitszeit des Teams welche ab 10. März mittels Punchtime mitgeloggt wurde beträgt insgesamt 113,6 Stunden.
 
 
-
+![](http://i.imgur.com/S8TfpVc.png)
 Hier sieht man die Arbeitsaufteilung, wie die ~ 113 Stunden aufgeteilt wurden. Es ist ersichtlich das 52% der Zeit in die Backend Programmierung geflossen ist. Trotzdem wurde diese bei Weitem nicht fertig. Für die Frontend Programmierung haben wir nur 39% der Zeit benötigt und konnten das Frontend Design trotzdem erfolgreich fertigstellen. Bei der Backend Programmierung lag das Problem daran das 2 Leute immer an der gleichen Arbeit auf einem gleichen Laptop gearbeitet haben. Sicherlich kann das in manchen Fällen schneller gehen als getrennt zu arbeiten, allerdings hätte man nicht die ganze Zeit zusammen arbeiten sollen. Insgesamt wurden 60 Stunden für die Backend Programmierung benötigt bis wir beschlossen haben das Projekt vorzeitig abzubrechen und ein ausführliches Lessons Learned zu starten. Diese 2x30 Stunden hätte man effektiver nützen können wenn die Personen getrennt an verschiedensten Teilen des Projekts gearbeitet hätten.
 
 
