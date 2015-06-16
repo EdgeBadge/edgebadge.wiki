@@ -1,4 +1,5 @@
 *Die Arbeitszeit bezieht sich ausschließlich auf die Umsetzungsphase (ab 10. März)*
+
 ![Arbeitszeitdiagramm](http://i.imgur.com/2OPOJWU.png)
 Aus der Analyse kann man erkennen, dass die Arbeit der Teammitglieder durchaus gleichmäßig verteilt war. Natürlich hat jedes Teammitglied nicht genau gleich viel gearbeitet wie das andere aber jeder hat getan was er konnte um das Projekt erfolgreich zu vollenden allerdings fehlte schlussendlich einfach zu viel Zeit die uns durch diverse Probleme verloren ging. Außerhalb der Schule wurde von uns allen gearbeitet wie man später in der Überstundentabelle darunter erkennen kann. Die Gesamtarbeitszeit des Teams welche ab 10. März mittels Punchtime mitgeloggt wurde beträgt insgesamt 113,6 Stunden.
 
