@@ -1,6 +1,6 @@
 #Lessons Learned
 * Vorgehensweise
-* Team
-* Arbeitszeit
-*Positive Aspekte
-*Negative Aspekte
+ * Team
+ * Arbeitszeit
+* Positive Aspekte
+* Negative Aspekte
