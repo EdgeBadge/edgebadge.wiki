@@ -1,0 +1,13 @@
+## Stimmung im Team
+Was auf jeden Fall beibehalten werden sollte war die Stimmung im Team. Jedem Mitglied war klar, dass in den Stunden in der Schule gearbeitet werden muss und jeder hat versucht zu einem guten Arbeitsklima beizutragen. Wir sind motiviert an unseren Aufträgen gesessen und haben versucht mit dem Projekt weiter zu kommen. Niemand hat das Projekt, ob absichtlich oder unabsichtlich, sabotiert und alle waren im Großen und Ganzen sehr engagiert. 
+Hilfsbereitschaft war selbstverständlich für uns, da wir alle unsere Stärken in verschiedenen Bereichen haben und uns klar war, dass wir diese mit den anderen Teammitgliedern teilen sollten, um am Ende ein erfolgreiches Projekt auf die Beine zu stellen.
+
+## Lernbereitschaft
+Außerdem war die Bereitschaft neue Sachen zu lernen ausgesprochen groß. Wir hatten uns viele neue Sachen anzueignen und doch hat niemand gemeckert, im Gegenteil, wir haben uns darüber gefreut neues zu lernen. Dadurch hat sich jedes Teammitglied über das Jahr enorm weiterentwickelt, was gerade an einer Schule einer der wichtigsten Faktoren ist. Das ist eine Eigenschaft die wir in Folgeprojekten auf jeden Fall beibehalten wollen.
+
+## Arbeitseinteilung & Motivation
+Weiters war die Arbeitsaufteilung sehr gerecht. Jedem Teammitglied wurde ungefähr die gleiche Menge an Arbeit zugeteilt, dadurch hat sich keiner überfordert bzw. ungerecht behandelt gefühlt. Außerdem war die zugeteilte Arbeit größtenteils auf die Spezialisierungen der einzelnen Leute angepasst, somit konnte viel Zeit gespart werden, da jeder an Bereichen arbeiten konnte, mit denen er schon mehr Erfahrung hatte und dadurch seine Stärken besser ausspielen konnte. 
+Dies half uns auch enorm weiter über das Jahr motiviert zu bleiben. Hätten wir durchgehend Aufgaben an wenig daran interessierte Teammitgliedern gegeben, obwohl es andere Leute gibt, welche möglicherweise viel Spaß an der Aufgabe gehabt hätten, so hätte dies in einem enormen Verlust an Arbeitsmoral resultiert. Da wir uns aber viele Gedanken darüber gemacht haben, wer für welche Aufgabe am besten geeignet ist und am meisten Spaß daran hat, war es uns möglich die Arbeitsmoral auf einem hohen Niveau konstant zu halten. 
+
+## Arbeitsqualität
+Sobald wir uns an eine Aufgabe gesetzt haben, haben wir versucht diese so gut es uns möglich war zu lösen.  Es war uns wichtiger eine Aufgabe langsam, aber dafür qualitativ hochwertig, als schnell, aber dafür falsch zu lösen. Jedes einzelne Feature sollte sorgfältig behandelt und durchdacht bearbeitet werden.
